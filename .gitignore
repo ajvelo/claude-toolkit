@@ -1,0 +1,49 @@
+# MCP config
+.mcp.json
+snowflake-mcp-config.yaml
+mcp/*.env
+
+# Secrets and credentials
+.env*
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.jks
+credentials.json
+secrets.yaml
+secrets.yml
+service-account.json
+settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# MCP tool artifacts
+.playwright-mcp/
+
+# CLI-installed agent skills
+.agents/
+
+# Claude Code runtime state
+.claude/scheduled_tasks.lock
+.claude/worktrees/
+
+# Node
+node_modules/
+ralph-loop.local.md
+
+# Python bytecode
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
